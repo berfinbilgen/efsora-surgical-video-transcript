@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pipeline Control</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <h1>Cholecystectomy Pipeline</h1>
+    <div class="config-path">config: <code>{{ config_path }}</code></div>
+  </header>
+
+  <main>
+    <section class="panel" id="config-panel">
+      <div class="panel-head">
+        <h2>Configuration</h2>
+        <button id="save-btn" class="btn btn-secondary">Save config</button>
+        <span id="save-status" class="status-text"></span>
+      </div>
+
+      <form id="config-form">
+        {% for section, fields in schema %}
+        <fieldset>
+          <legend>{{ section }}</legend>
+          {% for path, label, kind in fields %}
+          <div class="field-row">
+            <label for="f_{{ path }}">{{ label }}</label>
+            {% if kind == 'bool' %}
+              <input type="checkbox" id="f_{{ path }}" name="{{ path }}"
+                     data-kind="bool" {% if values[path] %}checked{% endif %}>
+            {% elif kind == 'int' %}
+              <input type="number" step="1" id="f_{{ path }}" name="{{ path }}"
+                     data-kind="int" value="{{ values[path] }}">
+            {% elif kind == 'float' %}
+              <input type="number" step="any" id="f_{{ path }}" name="{{ path }}"
+                     data-kind="float" value="{{ values[path] }}">
+            {% else %}
+              <input type="text" id="f_{{ path }}" name="{{ path }}"
+                     data-kind="str" value="{{ values[path] }}">
+            {% endif %}
+          </div>
+          {% endfor %}
+        </fieldset>
+        {% endfor %}
+      </form>
+    </section>
+
+    <section class="panel" id="run-panel">
+      <div class="panel-head">
+        <h2>Run</h2>
+        <span id="run-status" class="status-text status-idle">idle</span>
+      </div>
+      <div class="run-buttons">
+        <button id="run-stage0" class="btn">Run Stage 0 (Extract + Classify)</button>
+        <button id="run-stage1" class="btn">Run Stage 1 (Gemini)</button>
+        <button id="run-stage2" class="btn">Run Stage 2 (Qwen)</button>
+        <button id="run-full" class="btn btn-primary">Run Full Pipeline</button>
+        <button id="stop-btn" class="btn btn-danger" disabled>Stop</button>
+      </div>
+      <div class="log-head">
+        <span>Live output</span>
+        <label class="autoscroll"><input type="checkbox" id="autoscroll" checked> auto-scroll</label>
+      </div>
+      <pre id="log"></pre>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

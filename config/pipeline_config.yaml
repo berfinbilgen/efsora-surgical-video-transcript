@@ -1,0 +1,87 @@
+# Pipeline config for run_pipeline_e2e.py
+#
+# Edit this file between runs instead of touching code. `run_id` is used to
+# build every output filename below (via the {run_id} placeholder), so a new
+# video normally only needs `run_id` and `frames_dir` changed.
+#
+# Running the script with no arguments reads this file and executes both
+# stages end-to-end: python scripts/run_pipeline_e2e.py
+
+run_id: "frame9"
+
+paths:
+  frames_dir: "internal_frame9"
+  batch_summaries_json: "batch_summaries/summary_batch_{run_id}.json"
+  segments_json: "outputs/timestamped_segments_{run_id}.json"
+  transcript_json: "outputs/surgical_transcript_{run_id}.json"
+  transcript_md: "outputs/surgical_transcript_{run_id}.md"
+  cost_report_md: "outputs/pipeline_cost_report_{run_id}.md"
+
+# Both stages currently call OpenRouter (Gemini is reached THROUGH OpenRouter
+# in this project, not via Google's native API) so both keys point at the
+# same file today. Kept as two separate settings so a future switch to a
+# native Gemini key only needs this file changed, not the script.
+api_keys:
+  gemini_key_file: "config/api_keys.md"
+  openrouter_key_file: "config/api_keys.md"
+
+video:
+  # Confirm this with the operator before every new video -- never assumed.
+  fps: 30.0
+
+# ---------------------------------------------------------------------------
+# Stage 0: extract frames from a raw video file and classify each one as
+# internal (laparoscope view) or external (OR-room shot). Leave video_path
+# empty to skip Stage 0 entirely and use an already-populated frames_dir
+# (this is how frame5/7/8/9 were run before Stage 0 existed).
+# ---------------------------------------------------------------------------
+stage0_frame_extraction:
+  video_path: ""                       # full path to the source video on this computer
+  frames_per_minute: 20                # frames randomly sampled per minute of video
+  sample_seed: 42                      # deterministic sampling
+  extract_external: false              # also save external (OR-room) frames?
+  external_frames_dir: "external_{run_id}"
+  classification_json: "outputs/classification_{run_id}.json"
+
+# ---------------------------------------------------------------------------
+# Stage 1: per-batch Gemini captioning
+# ---------------------------------------------------------------------------
+stage1_captioning:
+  model: "google/gemini-2.5-flash-lite"
+  batch_size: 15
+  stride: 15
+  delay_seconds: 6.0          # pause between requests (rate limiting)
+  max_dim_px: 768              # downscale long edge before upload; 0 = originals
+  request_timeout_seconds: 240
+  max_retries: 4
+  max_tokens: 1000
+  temperature: 0.0
+  gap_seconds: 60.0            # unrecorded stretch this long forces a batch boundary
+  split_batches_on_gaps: true
+  duplicate_window: 3          # reject a summary matching any of the last N accepted
+  duplicate_similarity_threshold: 0.80
+  min_summary_chars: 110
+  preview_batches: 3           # check this many, then auto-continue if all ok
+
+# ---------------------------------------------------------------------------
+# Stage 2: Qwen transcript synthesis
+# ---------------------------------------------------------------------------
+stage2_synthesis:
+  # Tried in order: OpenRouter retired the ":free" slug once already (HTTP 404
+  # pointing at the paid one), so the script falls back automatically and logs
+  # the switch rather than failing the run.
+  model: "qwen/qwen3.8-max"
+  fallback_model: "qwen/qwen3.8-max"
+  max_batches_per_segment: 4
+  max_minutes_per_segment: 5.0
+  long_segment_flag_minutes: 8.0      # flag a segment spanning more than this
+  repetitive_source_threshold: 0.6    # + repetitive source text also flags it
+  min_narrative_words: 50
+  max_verbatim_overlap: 0.3
+  max_tokens: 1600
+  temperature: 0.6
+  attempts_per_segment: 10            # validator retries before falling back
+  http_retries: 5
+  request_timeout_seconds: 180
+  delay_seconds: 4.0
+  preview_segments: 3          # check this many, then auto-continue if all ok

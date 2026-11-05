@@ -1,0 +1,55 @@
+# Comparison run: same frame9 stage-1 captions, Stage 2 synthesized with
+# qwen/qwen-2.5-72b-instruct instead of qwen3.8-max, to compare speed/cost/quality.
+# batch_summaries_json intentionally points at the existing frame9 Stage 1 output
+# (no {run_id} placeholder) so Stage 1 is NOT re-run.
+
+run_id: "frame9_qwen72b"
+
+paths:
+  frames_dir: "internal_frame9"
+  batch_summaries_json: "batch_summaries/summary_batch_frame9.json"
+  segments_json: "outputs/timestamped_segments_{run_id}.json"
+  transcript_json: "outputs/surgical_transcript_{run_id}.json"
+  transcript_md: "outputs/surgical_transcript_{run_id}.md"
+  cost_report_md: "outputs/pipeline_cost_report_{run_id}.md"
+
+api_keys:
+  gemini_key_file: "config/api_keys.md"
+  openrouter_key_file: "config/api_keys.md"
+
+video:
+  fps: 30.0
+
+stage1_captioning:
+  model: "google/gemini-2.5-flash-lite"
+  batch_size: 15
+  stride: 15
+  delay_seconds: 6.0
+  max_dim_px: 768
+  request_timeout_seconds: 240
+  max_retries: 4
+  max_tokens: 1000
+  temperature: 0.0
+  gap_seconds: 60.0
+  split_batches_on_gaps: true
+  duplicate_window: 3
+  duplicate_similarity_threshold: 0.80
+  min_summary_chars: 110
+  preview_batches: 3
+
+stage2_synthesis:
+  model: "qwen/qwen-2.5-72b-instruct"
+  fallback_model: "qwen/qwen-2.5-72b-instruct"
+  max_batches_per_segment: 4
+  max_minutes_per_segment: 5.0
+  long_segment_flag_minutes: 8.0
+  repetitive_source_threshold: 0.6
+  min_narrative_words: 50
+  max_verbatim_overlap: 0.3
+  max_tokens: 1600
+  temperature: 0.6
+  attempts_per_segment: 10
+  http_retries: 5
+  request_timeout_seconds: 180
+  delay_seconds: 4.0
+  preview_segments: 3

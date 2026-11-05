@@ -1,0 +1,10 @@
+# Dependencies for the surgical-video pipeline (scripts/run_pipeline_e2e.py)
+# and its GUI (scripts/gui/app.py). Install with:
+#   pip install -r requirements.txt
+Flask
+requests
+PyYAML
+ruamel.yaml
+Pillow
+opencv-python-headless
+numpy

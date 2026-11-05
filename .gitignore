@@ -1,0 +1,13 @@
+# secrets
+config/api_keys.md
+config/settings.local.json
+*.env
+.env
+# data and frames (Cholec80 / CholecSeg8k are licensed; not redistributed)
+internal_frame*/
+frames/
+videos/
+*.mp4
+__pycache__/
+*.pyc
+logs/

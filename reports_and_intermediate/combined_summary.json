@@ -1,0 +1,719 @@
+{
+  "total_batches": 79,
+  "total_cost_usd": 0.097238,
+  "total_latency_ms": 857999,
+  "avg_latency_ms": 10860.7,
+  "batches": [
+    {
+      "batch": 1,
+      "start_frame": "frame_0000178.jpg",
+      "end_frame": "frame_0001508.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 4811,
+      "cost_usd": 0.0013419,
+      "summary": "Across this sequence of frames, a surgical instrument, likely a grasper, is used to manipulate and retract the small intestine. The intestine is progressively moved and repositioned, revealing underlying tissue and creating a clearer surgical field. This action appears to be part of the dissection or exposure phase of the surgery."
+    },
+    {
+      "batch": 2,
+      "start_frame": "frame_0001516.jpg",
+      "end_frame": "frame_0003032.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 2592,
+      "cost_usd": 0.0013818,
+      "summary": "Across this sequence of frames, a surgical instrument, likely a grasper, continues to manipulate and retract the small intestine. The intestine is progressively moved and repositioned, revealing underlying tissue and creating a clearer surgical field. This new batch of frames (a) continues the same action as the previous batch."
+    },
+    {
+      "batch": 3,
+      "start_frame": "frame_0003130.jpg",
+      "end_frame": "frame_0004141.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 2516,
+      "cost_usd": 0.0013818,
+      "summary": "Across this sequence of frames, a surgical instrument, likely a grasper, continues to manipulate and retract the small intestine. The intestine is progressively moved and repositioned, revealing underlying tissue and creating a clearer surgical field. This new batch of frames (a) continues the same action as the previous batch."
+    },
+    {
+      "batch": 4,
+      "start_frame": "frame_0004169.jpg",
+      "end_frame": "frame_0005561.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 19834,
+      "cost_usd": 0.0013818,
+      "summary": "Across this sequence of frames, a surgical instrument, likely a grasper, continues to manipulate and retract the small intestine. The intestine is progressively moved and repositioned, revealing underlying tissue and creating a clearer surgical field. This new batch of frames (a) continues the same action as the previous batch."
+    },
+    {
+      "batch": 5,
+      "start_frame": "frame_0005655.jpg",
+      "end_frame": "frame_0006894.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 4224,
+      "cost_usd": 0.0013818,
+      "summary": "Across this sequence of frames, a surgical instrument, likely a grasper, continues to manipulate and retract the small intestine. The intestine is progressively moved and repositioned, revealing underlying tissue and creating a clearer surgical field. This new batch of frames (a) continues the same action as the previous batch."
+    },
+    {
+      "batch": 6,
+      "start_frame": "frame_0007098.jpg",
+      "end_frame": "frame_0008128.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 17387,
+      "cost_usd": 0.0013818,
+      "summary": "Across this sequence of frames, a surgical instrument, likely a grasper, continues to manipulate and retract the small intestine. The intestine is progressively moved and repositioned, revealing underlying tissue and creating a clearer surgical field. This new batch of frames (a) continues the same action as the previous batch."
+    },
+    {
+      "batch": 7,
+      "start_frame": "frame_0008501.jpg",
+      "end_frame": "frame_0009777.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 5023,
+      "cost_usd": 0.0013818,
+      "summary": "Across this sequence of frames, a surgical instrument, likely a grasper, continues to manipulate and retract the small intestine. The intestine is progressively moved and repositioned, revealing underlying tissue and creating a clearer surgical field. This new batch of frames (a) continues the same action as the previous batch."
+    },
+    {
+      "batch": 8,
+      "start_frame": "frame_0009946.jpg",
+      "end_frame": "frame_0010935.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 3756,
+      "cost_usd": 0.0013818,
+      "summary": "Across this sequence of frames, a surgical instrument, likely a grasper, continues to manipulate and retract the small intestine. The intestine is progressively moved and repositioned, revealing underlying tissue and creating a clearer surgical field. This new batch of frames (a) continues the same action as the previous batch."
+    },
+    {
+      "batch": 9,
+      "start_frame": "frame_0011232.jpg",
+      "end_frame": "frame_0031507.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 12585,
+      "cost_usd": 0.0014018,
+      "summary": "Across this sequence of frames, a gloved hand is visible, manipulating and retracting what appears to be the small intestine. The hand moves the intestine, revealing underlying tissue and creating a clearer surgical field. This new batch (b) transitions to a new step, as the previous action of instrument-based retraction is replaced by manual manipulation."
+    },
+    {
+      "batch": 10,
+      "start_frame": "frame_0031547.jpg",
+      "end_frame": "frame_0033331.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 3686,
+      "cost_usd": 0.0014792,
+      "summary": "Across this sequence of frames, the surgical field initially appears obscured, with only reddish tissue visible. As the frames progress, a gloved finger or thumb becomes visible, manipulating and retracting tissue, eventually revealing underlying anatomical structures and creating a clearer view of the surgical site. This new batch (c) shows a clearly different phase of the surgery, as the previous action of manual manipulation of the small intestine has transitioned to a different area of the surgical field and a different type of tissue manipulation."
+    },
+    {
+      "batch": 11,
+      "start_frame": "frame_0033385.jpg",
+      "end_frame": "frame_0034807.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 10116,
+      "cost_usd": 0.0014107,
+      "summary": "Across this sequence of frames, a surgical instrument, possibly a grasper or dissector, is introduced into the surgical field and appears to be manipulating or retracting tissue. The instrument moves across the lower portion of the frame, interacting with the reddish tissue.\n\nThis new batch (c) shows a clearly different phase of the surgery."
+    },
+    {
+      "batch": 12,
+      "start_frame": "frame_0034842.jpg",
+      "end_frame": "frame_0036140.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 40618,
+      "cost_usd": 0.0014014,
+      "summary": "Across this sequence of frames, a surgical clip applier is introduced into the surgical field and applies a clip to tissue. The instrument then retracts, and the view becomes obscured, possibly due to a change in camera position or the introduction of another instrument.\n\nThis new batch (c) shows a clearly different phase of the surgery."
+    },
+    {
+      "batch": 13,
+      "start_frame": "frame_0036164.jpg",
+      "end_frame": "frame_0038447.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 9874,
+      "cost_usd": 0.0014339,
+      "summary": "Across this sequence of frames, the view of the surgical field is initially obscured, then a surgical instrument, possibly a dissector or cautery device, is briefly visible. The instrument then retracts, and the view becomes obscured again, followed by a brief period of darkness before the surgical field is partially visible once more.\n\nThis new batch (c) shows a clearly different phase of the surgery."
+    },
+    {
+      "batch": 14,
+      "start_frame": "frame_0038610.jpg",
+      "end_frame": "frame_0039750.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 3410,
+      "cost_usd": 0.0014403,
+      "summary": "Across this sequence of frames, the surgical field becomes visible, revealing what appears to be a section of the small intestine. A surgical clip applier is then introduced and used to apply a clip to a vessel or duct, followed by the introduction of another instrument, possibly a dissector, which is used to manipulate the tissue.\n\nThis new batch (c) shows a clearly different phase of the surgery."
+    },
+    {
+      "batch": 15,
+      "start_frame": "frame_0039804.jpg",
+      "end_frame": "frame_0042019.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 4618,
+      "cost_usd": 0.0013906,
+      "summary": "Across this sequence of frames, a surgical instrument, possibly a dissector, is used to manipulate and clear tissue, revealing more of the underlying anatomy. Subsequently, a grasping instrument is introduced and used to grasp and manipulate tissue.\n\nThis new batch (c) shows a clearly different phase of the surgery."
+    },
+    {
+      "batch": 16,
+      "start_frame": "frame_0042156.jpg",
+      "end_frame": "frame_0043419.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 10851,
+      "cost_usd": 0.00028638,
+      "summary": "Across this sequence of frames, a surgical clip applier is used to apply clips to tissue, followed by the use of a dissecting instrument to separate the clipped tissue. This action is repeated, suggesting the ligation and division of structures.\n\nThis new batch (c) shows a clearly different phase of the surgery."
+    },
+    {
+      "batch": 17,
+      "start_frame": "frame_0043436.jpg",
+      "end_frame": "frame_0044498.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 13949,
+      "cost_usd": 0.0013702,
+      "summary": "Across this sequence of frames, a dissecting instrument is used to carefully separate tissue, revealing more of the underlying structures. This action appears to be focused on further freeing the gallbladder from its attachments.\n\nThis new batch (c) shows a clearly different phase of the surgery."
+    },
+    {
+      "batch": 18,
+      "start_frame": "frame_0044607.jpg",
+      "end_frame": "frame_0045867.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 3408,
+      "cost_usd": 0.0013928,
+      "summary": "Across this sequence of frames, a dissecting instrument is used to further separate tissue, revealing more of the underlying structures. The instrument then appears to be used to cauterize or seal blood vessels, as evidenced by the visible smoke and charring. This new batch (c) shows a clearly different phase of the surgery."
+    },
+    {
+      "batch": 19,
+      "start_frame": "frame_0045904.jpg",
+      "end_frame": "frame_0047103.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 26626,
+      "cost_usd": 0.0013958,
+      "summary": "Across this sequence of frames, a dissecting instrument is used to further separate tissue, revealing more of the underlying structures. The instrument then appears to be used to cauterize or seal blood vessels, as evidenced by the visible smoke and charring. This new batch (c) shows a clearly different phase of the surgery."
+    },
+    {
+      "batch": 20,
+      "start_frame": "frame_0047105.jpg",
+      "end_frame": "frame_0048810.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 4185,
+      "cost_usd": 0.0013958,
+      "summary": "Across this sequence of frames, a dissecting instrument is used to further separate tissue, revealing more of the underlying structures. The instrument then appears to be used to cauterize or seal blood vessels, as evidenced by the visible smoke and charring. This new batch (c) shows a clearly different phase of the surgery."
+    },
+    {
+      "batch": 21,
+      "start_frame": "frame_0048916.jpg",
+      "end_frame": "frame_0050238.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 9756,
+      "cost_usd": 0.0015408,
+      "summary": "Across this sequence of frames, a dissecting instrument is used to further separate tissue, revealing more of the underlying structures. The instrument then appears to be used to cauterize or seal blood vessels, as evidenced by the visible smoke and charring. This new batch (c) shows a clearly different phase of the surgery.\n\nIn this new sequence of frames, a surgical clip applier is introduced and used to place a clip on a vessel or duct. The clip is visible as a white, cylindrical object being deployed by the instrument. This new batch (c) shows a clearly different phase of the surgery."
+    },
+    {
+      "batch": 22,
+      "start_frame": "frame_0050362.jpg",
+      "end_frame": "frame_0051771.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 9785,
+      "cost_usd": 0.0014032,
+      "summary": "Across this sequence of frames, a surgical clip applier is used to place a clip on a vessel or duct. The clip is visible as a white, cylindrical object being deployed by the instrument, and then the instrument is withdrawn. This new batch (a) continues the same action as the previous batch."
+    },
+    {
+      "batch": 23,
+      "start_frame": "frame_0051836.jpg",
+      "end_frame": "frame_0052666.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 4649,
+      "cost_usd": 0.0013846,
+      "summary": "Across this sequence of frames, a surgical clip applier is used to place a clip on a vessel or duct. The clip is visible as a white, cylindrical object being deployed by the instrument, and then the instrument is withdrawn. This new batch (a) continues the same action as the previous batch."
+    },
+    {
+      "batch": 24,
+      "start_frame": "frame_0052825.jpg",
+      "end_frame": "frame_0054142.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 21499,
+      "cost_usd": 0.0013646,
+      "summary": "Across this sequence of frames, a surgical clip applier is used to deploy a clip, which is visible as a white cylindrical object. The instrument then begins to withdraw from the surgical field. This new batch (a) continues the same action as the previous batch."
+    },
+    {
+      "batch": 25,
+      "start_frame": "frame_0054236.jpg",
+      "end_frame": "frame_0055583.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 4341,
+      "cost_usd": 0.0013647,
+      "summary": "Across this sequence of frames, the surgical clip applier continues to withdraw from the surgical field, eventually disappearing from view. A new instrument, a grasper, then enters the field and manipulates the tissue. This new batch (b) transitions to a new step."
+    },
+    {
+      "batch": 26,
+      "start_frame": "frame_0055727.jpg",
+      "end_frame": "frame_0056693.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 16973,
+      "cost_usd": 0.0013775,
+      "summary": "Across these frames, a grasper is used to manipulate the gallbladder, pulling it into different positions. This manipulation appears to be part of the dissection process, as the grasper moves the gallbladder to expose underlying tissue.\n\nThis new batch (a) continues the same action as the previous batch."
+    },
+    {
+      "batch": 27,
+      "start_frame": "frame_0056847.jpg",
+      "end_frame": "frame_0058345.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 6210,
+      "cost_usd": 0.001439,
+      "summary": "Across these frames, a grasper is initially seen manipulating the gallbladder, then a second instrument, possibly a dissector or cautery device, is introduced and used to dissect tissue around the gallbladder. The dissection progresses, revealing more underlying tissue and eventually leading to the application of clips to a vessel or duct. This new batch (b) transitions to a new step, specifically the dissection and clipping phase of the surgery."
+    },
+    {
+      "batch": 28,
+      "start_frame": "frame_0058483.jpg",
+      "end_frame": "frame_0059756.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 28790,
+      "cost_usd": 0.0014315,
+      "summary": "Across this sequence of frames, a grasper is used to manipulate and retract tissue, revealing more of the surgical field. A clip applier is then introduced and used to apply clips to a structure, likely a vessel or duct, which is then divided. This new batch (a) continues the same action as the previous batch, specifically the dissection and clipping phase of the surgery."
+    },
+    {
+      "batch": 29,
+      "start_frame": "frame_0059792.jpg",
+      "end_frame": "frame_0060932.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 7586,
+      "cost_usd": 0.0014091,
+      "summary": "Across this sequence of frames, a grasper is used to manipulate and retract tissue, specifically the gallbladder, to expose the surgical field. The grasper then appears to be used to dissect or separate tissue around the gallbladder. This new batch (a) continues the same action as the previous batch, specifically the dissection and clipping phase of the surgery."
+    },
+    {
+      "batch": 30,
+      "start_frame": "frame_0061200.jpg",
+      "end_frame": "frame_0062387.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 2958,
+      "cost_usd": 0.0014295,
+      "summary": "Across this sequence of frames, a grasper is initially visible, then retracts out of view. The tissue that was being manipulated by the grasper, which appears to be the gallbladder, is then released and moves back into a more natural position within the surgical field. This new batch (b) transitions to a new step, as the grasper is no longer actively manipulating the tissue."
+    },
+    {
+      "batch": 31,
+      "start_frame": "frame_0062442.jpg",
+      "end_frame": "frame_0064268.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 8915,
+      "cost_usd": 0.0014097,
+      "summary": "Across this sequence of frames, a grasper enters the surgical field from the upper right, manipulates the tissue, and then retracts out of view. The tissue, which appears to be the gallbladder, is then released and moves back into a more natural position within the surgical field. This new batch (b) transitions to a new step."
+    },
+    {
+      "batch": 32,
+      "start_frame": "frame_0064296.jpg",
+      "end_frame": "frame_0065198.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 27559,
+      "cost_usd": 0.001377,
+      "summary": "Across this sequence of frames, the camera view changes significantly, moving from a close-up of what appears to be the liver and surrounding tissue to a wider view of the abdominal cavity, revealing loops of intestine. This new batch (c) shows a clearly different phase of the surgery."
+    },
+    {
+      "batch": 33,
+      "start_frame": "frame_0065207.jpg",
+      "end_frame": "frame_0066540.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 12461,
+      "cost_usd": 0.0014009,
+      "summary": "Across this sequence of frames, a surgical instrument is introduced into the field, used to manipulate and dissect tissue, and then removed. The instrument appears to be a grasper or dissector, and it is used to separate and clear tissue, revealing more of the underlying structures.\n\nThis new batch (b) transitions to a new step."
+    },
+    {
+      "batch": 34,
+      "start_frame": "frame_0066611.jpg",
+      "end_frame": "frame_0068025.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 4636,
+      "cost_usd": 0.0,
+      "summary": "Across this sequence of frames, the camera view changes significantly, moving from a close-up of"
+    },
+    {
+      "batch": 35,
+      "start_frame": "frame_0068137.jpg",
+      "end_frame": "frame_0069522.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 11486,
+      "cost_usd": 0.0014098,
+      "summary": "Across this sequence of frames, a surgical instrument, likely a grasper, is introduced into the surgical field from the right side of the image. It then moves towards the center, appearing to manipulate or clear tissue. This new batch (b) transitions to a new step, as an instrument is now actively engaged in the surgical field, which was not present in the previous context."
+    },
+    {
+      "batch": 36,
+      "start_frame": "frame_0069544.jpg",
+      "end_frame": "frame_0070762.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 34222,
+      "cost_usd": 0.0013816,
+      "summary": "Across this sequence of frames, a surgical instrument, likely a grasper, is seen manipulating the tissue, pulling it towards the left side of the image. This action appears to be creating tension or exposing underlying structures. This new batch (a) continues the same action as the previous batch."
+    },
+    {
+      "batch": 37,
+      "start_frame": "frame_0070767.jpg",
+      "end_frame": "frame_0072308.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 16355,
+      "cost_usd": 0.00027271,
+      "summary": "Across this sequence of frames, a grasper is seen manipulating tissue, pulling it towards the left side of the image, which appears to be the gallbladder. This action continues to expose the gallbladder and surrounding structures.\n\nThis new batch (a) continues the same action as the previous batch."
+    },
+    {
+      "batch": 38,
+      "start_frame": "frame_0072312.jpg",
+      "end_frame": "frame_0119185.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 22285,
+      "cost_usd": 0.0014137,
+      "summary": "Across this sequence of frames, a grasper is seen manipulating the gallbladder, pulling it to the left and then to the right, while another instrument, possibly a dissector or cautery device, is used to separate the gallbladder from surrounding tissue. The gallbladder is progressively dissected and detached from its bed.\n\nThis new batch (b) transitions to a new step."
+    },
+    {
+      "batch": 39,
+      "start_frame": "frame_0119541.jpg",
+      "end_frame": "frame_0120849.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 4618,
+      "cost_usd": 0.0014182,
+      "summary": "Across this sequence of frames, a grasper is seen manipulating the gallbladder, pulling it to the left and then to the right, while another instrument, possibly a dissector or cautery device, is used to separate the gallbladder from surrounding tissue. The gallbladder is progressively dissected and detached from its bed.\n\nThis new batch (b) transitions to a new step."
+    },
+    {
+      "batch": 40,
+      "start_frame": "frame_0120869.jpg",
+      "end_frame": "frame_0122031.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 3164,
+      "cost_usd": 0.0013907,
+      "summary": "Across this sequence of frames, a grasper is introduced into the surgical field and is seen manipulating tissue, possibly to clear the view or reposition structures. The tissue appears to be the small intestine, which is being moved to expose the underlying area.\n\nThis new batch (b) transitions to a new step."
+    },
+    {
+      "batch": 41,
+      "start_frame": "frame_0122054.jpg",
+      "end_frame": "frame_0123421.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 12403,
+      "cost_usd": 0.0013674,
+      "summary": "Across this sequence of frames, a grasper is used to manipulate and dissect tissue, revealing underlying structures. The grasper appears to be carefully separating layers of tissue, possibly to expose the cystic duct or artery. This new batch (b) transitions to a new step."
+    },
+    {
+      "batch": 42,
+      "start_frame": "frame_0123443.jpg",
+      "end_frame": "frame_0125050.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 7069,
+      "cost_usd": 0.0013975,
+      "summary": "Across this sequence of frames, a grasper is used to manipulate and retract tissue, revealing underlying structures. The grasper then moves out of view, and the tissue is further manipulated, possibly by another instrument or by the camera itself, to expose more of the surgical field. This new batch (b) transitions to a new step."
+    },
+    {
+      "batch": 43,
+      "start_frame": "frame_0125136.jpg",
+      "end_frame": "frame_0126580.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 3087,
+      "cost_usd": 0.0014039,
+      "summary": "Across this sequence of frames, a grasper is introduced into the surgical field from the lower right, and it begins to manipulate the tissue, specifically the gallbladder, by gently pulling it downwards and to the right. This action appears to be further exposing the area around the gallbladder.\n\nThis new batch (b) transitions to a new step."
+    },
+    {
+      "batch": 44,
+      "start_frame": "frame_0126612.jpg",
+      "end_frame": "frame_0127716.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 3380,
+      "cost_usd": 0.0014117,
+      "summary": "Across this sequence of frames, a grasper is used to manipulate the gallbladder, initially pulling it downwards and to the right, then releasing it, and finally re-grasping and pulling it to the left. This action appears to be further exposing the area around the gallbladder.\n\nThis new batch (a) continues the same action as the previous batch."
+    },
+    {
+      "batch": 45,
+      "start_frame": "frame_0127773.jpg",
+      "end_frame": "frame_0129229.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 11295,
+      "cost_usd": 0.0,
+      "summary": "Across this sequence of frames, the gallbladder is being manipulated and pulled to the left, revealing more of the surrounding tissue"
+    },
+    {
+      "batch": 46,
+      "start_frame": "frame_0129245.jpg",
+      "end_frame": "frame_0130502.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 4813,
+      "cost_usd": 0.0013935,
+      "summary": "Across this sequence of frames, the gallbladder is being further manipulated and pulled to the left, causing it to stretch and reveal more of the underlying tissue. The tissue surrounding the gallbladder also appears to be retracting slightly, possibly due to the tension applied to the gallbladder.\n\nThis new batch (a) continues the same action as the previous batch."
+    },
+    {
+      "batch": 47,
+      "start_frame": "frame_0130615.jpg",
+      "end_frame": "frame_0131696.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 3318,
+      "cost_usd": 0.001417,
+      "summary": "Across this sequence of frames, the gallbladder is being manipulated and pulled to the left, causing the tissue around it to stretch and reveal more of the underlying structures. A surgical instrument, possibly a grasper, briefly enters the field of view in the later frames, further manipulating the tissue.\n\nThis new batch (a) continues the same action as the previous batch."
+    },
+    {
+      "batch": 48,
+      "start_frame": "frame_0131717.jpg",
+      "end_frame": "frame_0133145.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 35767,
+      "cost_usd": 0.0,
+      "summary": "Across"
+    },
+    {
+      "batch": 49,
+      "start_frame": "frame_0133184.jpg",
+      "end_frame": "frame_0134602.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 6420,
+      "cost_usd": 0.0014269,
+      "summary": "This sequence of frames shows the introduction of a surgical instrument, likely a grasper, into the surgical field. The instrument then manipulates and retracts a fleshy, pink anatomical structure, possibly the gallbladder, to expose underlying tissue. This new batch of frames (b) transitions to a new step, as it involves the introduction of an instrument and manipulation of an anatomical structure, which was not explicitly shown in the previous summary."
+    },
+    {
+      "batch": 50,
+      "start_frame": "frame_0134672.jpg",
+      "end_frame": "frame_0135665.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 25402,
+      "cost_usd": 0.0014793,
+      "summary": "In this sequence of frames, a surgical instrument, likely a dissector or a grasper, is introduced into the surgical field and used to manipulate and dissect the tissue surrounding the gallbladder. The instrument appears to be carefully separating the gallbladder from its attachments, revealing more of the underlying anatomical structures.\n\nThis new batch (b) transitions to a new step, as it involves the introduction of an instrument and manipulation of an anatomical structure, which was not explicitly shown in the previous summary."
+    },
+    {
+      "batch": 51,
+      "start_frame": "frame_0135735.jpg",
+      "end_frame": "frame_0137169.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 34798,
+      "cost_usd": 0.0014126,
+      "summary": "Across this sequence of frames, a surgical clip applier is introduced into the surgical field and used to apply a clip to a tubular anatomical structure, likely the cystic duct or artery, which is being manipulated by another instrument. This action secures the structure, preventing bleeding or leakage.\n\nThis new batch (b) transitions to a new step."
+    },
+    {
+      "batch": 52,
+      "start_frame": "frame_0137294.jpg",
+      "end_frame": "frame_0138584.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 2563,
+      "cost_usd": 0.0014192,
+      "summary": "Across this sequence of frames, a surgical instrument, likely a dissector or grasper, is used to manipulate and dissect tissue, possibly the cystic duct or artery, which appears to be ligated with a clip. The instrument moves in and out of the field, and the tissue is gently pulled and separated. This new batch (b) transitions to a new step."
+    },
+    {
+      "batch": 53,
+      "start_frame": "frame_0138620.jpg",
+      "end_frame": "frame_0139795.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 4521,
+      "cost_usd": 0.001406,
+      "summary": "Across this sequence of frames, a surgical instrument, likely a grasper, is used to manipulate and retract the gallbladder, moving it from the right side of the frame towards the center and then upwards. This action exposes more of the surrounding tissue and the base of the gallbladder.\n\nThis new batch (b) transitions to a new step."
+    },
+    {
+      "batch": 54,
+      "start_frame": "frame_0139804.jpg",
+      "end_frame": "frame_0141188.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 4640,
+      "cost_usd": 0.0014367,
+      "summary": "Across this sequence of frames, the camera view changes significantly, moving from a close-up of the gallbladder and surrounding tissue to a broader view of the abdominal cavity. A surgical clip is visible on a tubular structure, and a surgical instrument, likely a dissector or grasper, is then introduced into the field and used to manipulate tissue.\n\nThis new batch (b) transitions to a new step."
+    },
+    {
+      "batch": 55,
+      "start_frame": "frame_0141269.jpg",
+      "end_frame": "frame_0142787.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 6935,
+      "cost_usd": 0.0014106,
+      "summary": "Across this sequence of frames, a surgical instrument, likely a dissector or grasper, is repeatedly introduced into the field, used to manipulate and push aside the intestines, and then withdrawn. This action appears to be clearing the surgical field or repositioning anatomical structures.\n\nThis new batch (c) shows a clearly different phase of the surgery."
+    },
+    {
+      "batch": 56,
+      "start_frame": "frame_0142805.jpg",
+      "end_frame": "frame_0144199.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 20756,
+      "cost_usd": 0.0014045,
+      "summary": "Across this sequence of frames, a surgical instrument, likely a dissector or grasper, is repeatedly introduced into the field, used to manipulate and push aside the intestines, and then withdrawn. This action appears to be clearing the surgical field or repositioning anatomical structures. This new batch (c) continues the same action as the previous batch."
+    },
+    {
+      "batch": 57,
+      "start_frame": "frame_0144281.jpg",
+      "end_frame": "frame_0145477.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 1559,
+      "cost_usd": 0.0013967,
+      "summary": "Across this sequence of frames, a surgical instrument, likely a dissector, is repeatedly introduced into the field, used to manipulate and push aside the intestines, and then withdrawn. This action appears to be clearing the surgical field or repositioning anatomical structures. This new batch (a) continues the same action as the previous batch."
+    },
+    {
+      "batch": 58,
+      "start_frame": "frame_0145548.jpg",
+      "end_frame": "frame_0146548.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 20693,
+      "cost_usd": 0.0013958,
+      "summary": "Across this sequence of frames, a surgical instrument, likely a dissector, is used to manipulate and push aside the intestines. The instrument is repeatedly introduced into the field, used to clear the surgical field or reposition anatomical structures, and then withdrawn.\n\nThis new batch (a) continues the same action as the previous batch."
+    },
+    {
+      "batch": 59,
+      "start_frame": "frame_0146651.jpg",
+      "end_frame": "frame_0148159.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 4635,
+      "cost_usd": 0.0013958,
+      "summary": "Across this sequence of frames, a surgical instrument, likely a dissector, is used to manipulate and push aside the intestines. The instrument is repeatedly introduced into the field, used to clear the surgical field or reposition anatomical structures, and then withdrawn.\n\nThis new batch (a) continues the same action as the previous batch."
+    },
+    {
+      "batch": 60,
+      "start_frame": "frame_0148205.jpg",
+      "end_frame": "frame_0149429.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 1945,
+      "cost_usd": 0.0013933,
+      "summary": "Across this sequence of frames, a surgical instrument, likely a dissector, is used to manipulate and push aside the intestines. The instrument is repeatedly introduced into the field, used to clear the surgical field or reposition anatomical structures, and then withdrawn. This new batch (a) continues the same action as the previous batch."
+    },
+    {
+      "batch": 61,
+      "start_frame": "frame_0149585.jpg",
+      "end_frame": "frame_0150945.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 11496,
+      "cost_usd": 0.001393,
+      "summary": "Across this sequence of frames, a surgical instrument, likely a dissector, is used to manipulate and push aside the intestines. The instrument is repeatedly introduced into the field, used to clear the surgical field or reposition anatomical structures, and then withdrawn. This new batch (a) continues the same action as the previous batch."
+    },
+    {
+      "batch": 62,
+      "start_frame": "frame_0151020.jpg",
+      "end_frame": "frame_0152398.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 9377,
+      "cost_usd": 0.0014005,
+      "summary": "Across this sequence of frames, a surgical instrument, likely a dissector or grasper, is repeatedly introduced into the surgical field to manipulate and push aside the intestines. The instrument is used to clear the view or reposition the intestines, and then it is withdrawn. This new batch (a) continues the same action as the previous batch."
+    },
+    {
+      "batch": 63,
+      "start_frame": "frame_0152450.jpg",
+      "end_frame": "frame_0153287.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 12025,
+      "cost_usd": 0.0014014,
+      "summary": "Across this sequence of frames, a surgical instrument, likely a dissector or grasper, is repeatedly introduced into the surgical field to manipulate and push aside the intestines. The instrument is used to clear the view or reposition the intestines, and then it is withdrawn. This new batch (a) continues the same action as the previous batch."
+    },
+    {
+      "batch": 64,
+      "start_frame": "frame_0153481.jpg",
+      "end_frame": "frame_0155117.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 2995,
+      "cost_usd": 0.0013939,
+      "summary": "Across this sequence of frames, a surgical instrument, likely a grasper or dissector, is introduced into the surgical field and used to manipulate and push aside the intestines. The instrument is then withdrawn, and the intestines return to their previous position. This new batch (a) continues the same action as the previous batch."
+    },
+    {
+      "batch": 65,
+      "start_frame": "frame_0155373.jpg",
+      "end_frame": "frame_0156321.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 10110,
+      "cost_usd": 0.001393,
+      "summary": "Across this sequence of frames, a surgical instrument, likely a grasper or dissector, is introduced into the surgical field and used to manipulate and push aside the intestines. The instrument is then withdrawn, and the intestines return to their previous position. This new batch (a) continues the same action as the previous batch."
+    },
+    {
+      "batch": 66,
+      "start_frame": "frame_0156322.jpg",
+      "end_frame": "frame_0157509.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 3770,
+      "cost_usd": 0.0,
+      "summary": "Across"
+    },
+    {
+      "batch": 67,
+      "start_frame": "frame_0157511.jpg",
+      "end_frame": "frame_0158899.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 12431,
+      "cost_usd": 0.00057712,
+      "summary": "This sequence of frames shows the introduction of a surgical instrument, possibly a grasper or dissector, into the surgical field. The instrument is then used to manipulate and dissect tissue, followed by the introduction of another instrument, likely an electrocautery device, which is used to further dissect and coagulate tissue.\n\nThis new batch (b) transitions to a new step."
+    },
+    {
+      "batch": 68,
+      "start_frame": "frame_0159084.jpg",
+      "end_frame": "frame_0160873.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 1724,
+      "cost_usd": 0.0013491,
+      "summary": "This sequence of frames shows the surgical field being cleared of instruments, followed by the introduction of a new instrument, possibly a grasper, which then manipulates tissue. This new batch (b) transitions to a new step."
+    },
+    {
+      "batch": 69,
+      "start_frame": "frame_0161401.jpg",
+      "end_frame": "frame_0163078.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 8275,
+      "cost_usd": 0.0013698,
+      "summary": "This sequence of frames shows the surgical field being illuminated and then an instrument, likely a grasper, entering the field and manipulating tissue. The lighting changes significantly throughout the sequence, suggesting adjustments to the camera or light source.\n\nThis new batch (b) transitions to a new step."
+    },
+    {
+      "batch": 70,
+      "start_frame": "frame_0163206.jpg",
+      "end_frame": "frame_0165290.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 25501,
+      "cost_usd": 0.0,
+      "summary": "Across this sequence of frames, an instrument, likely a grasper, is seen entering the surgical field from the right and then from the left, manipulating the tissue. The tissue itself appears to be the"
+    },
+    {
+      "batch": 71,
+      "start_frame": "frame_0165328.jpg",
+      "end_frame": "frame_0166474.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 12992,
+      "cost_usd": 0.0,
+      "summary": "Across this sequence of frames, a grasper is seen manipulating tissue, pulling it into view and then releasing it. The grasper then"
+    },
+    {
+      "batch": 72,
+      "start_frame": "frame_0166509.jpg",
+      "end_frame": "frame_0168066.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 2121,
+      "cost_usd": 0.0013872,
+      "summary": "Across this sequence of frames, the view transitions from an obscured, out-of-focus image to a clear view of tissue and what appears to be a grasper. The grasper then manipulates the tissue, pulling it into view and then releasing it. This new batch of frames (b) transitions to a new step."
+    },
+    {
+      "batch": 73,
+      "start_frame": "frame_0168181.jpg",
+      "end_frame": "frame_0169668.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 8554,
+      "cost_usd": 0.0013886,
+      "summary": "Across this sequence of frames, the camera view shifts and rotates, revealing different areas of tissue. There are no instruments visible in these frames.\n\nThis new batch of frames (c) shows a clearly different phase of the surgery, as the previous action of manipulating tissue with a grasper is no longer occurring."
+    },
+    {
+      "batch": 74,
+      "start_frame": "frame_0169895.jpg",
+      "end_frame": "frame_0170947.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 2655,
+      "cost_usd": 0.0013999,
+      "summary": "Across this sequence of frames, a white structure, possibly a gallstone, is visible and then disappears from view. Subsequently, a needle and suture are introduced into the surgical field, and a suturing action appears to be performed on the tissue.\n\nThis new batch of frames (c) shows a clearly different phase of the surgery."
+    },
+    {
+      "batch": 75,
+      "start_frame": "frame_0170973.jpg",
+      "end_frame": "frame_0171885.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 12633,
+      "cost_usd": 0.00028318,
+      "summary": "Across this sequence of frames, a needle and suture are used to close an incision in the tissue. The needle is seen passing through the tissue, followed by the suture being pulled through to approximate the edges of the incision. This new batch of frames (a) continues the same action as the previous batch."
+    },
+    {
+      "batch": 76,
+      "start_frame": "frame_0171972.jpg",
+      "end_frame": "frame_0173525.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 1678,
+      "cost_usd": 0.0013796,
+      "summary": "Across this sequence of frames, a suture is being tied to close an incision in the tissue. A surgical instrument is seen manipulating the suture to form a knot, which is then tightened to approximate the edges of the incision. This new batch (a) continues the same action as the previous batch."
+    },
+    {
+      "batch": 77,
+      "start_frame": "frame_0173642.jpg",
+      "end_frame": "frame_0174836.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 28615,
+      "cost_usd": 0.0013968,
+      "summary": "Across this sequence of frames, a surgical instrument continues to manipulate a suture to form and tighten a knot, progressively closing an incision in the tissue. The knot is seen tightening, drawing the edges of the tissue closer together until the suture is fully secured. This new batch (a) continues the same action as the previous batch."
+    },
+    {
+      "batch": 78,
+      "start_frame": "frame_0174917.jpg",
+      "end_frame": "frame_0176332.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 3013,
+      "cost_usd": 0.0014083,
+      "summary": "Across the initial frames, a surgical instrument is seen manipulating a suture, which appears to be part of a knot-tying process. The instrument then moves away, and the view shifts to show the internal tissue, followed by another instrument entering the field and manipulating tissue.\n\nThis new batch (c) shows a clearly different phase of the surgery."
+    },
+    {
+      "batch": 79,
+      "start_frame": "frame_0176336.jpg",
+      "end_frame": "frame_0185416.jpg",
+      "model": "google/gemini-2.5-flash",
+      "latency_ms": 9718,
+      "cost_usd": 0.0005159,
+      "summary": "Across this sequence of frames, the view of the internal tissue changes, suggesting a movement or adjustment of the laparoscope. The lighting also changes, becoming significantly darker in the final frame.\n\nThis new batch (c) shows a clearly different phase of the surgery."
+    }
+  ]
+}

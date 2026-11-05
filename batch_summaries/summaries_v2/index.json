@@ -1,0 +1,331 @@
+{
+  "model": "google/gemini-2.5-flash",
+  "total_batches": 36,
+  "completed": 36,
+  "summaries": [
+    {
+      "batch": 1,
+      "file": "summary_1.md",
+      "start_frame": "frame_0001309.jpg",
+      "end_frame": "frame_0003266.jpg",
+      "frame_count": 15,
+      "continuity": "N/A (first batch)",
+      "summary": "A surgical bag containing tissue is being manipulated. A grasping instrument enters the frame and begins to pull the tissue out of the bag."
+    },
+    {
+      "batch": 2,
+      "file": "summary_2.md",
+      "start_frame": "frame_0003354.jpg",
+      "end_frame": "frame_0004296.jpg",
+      "frame_count": 15,
+      "continuity": "CONTINUES",
+      "summary": "Two grasping instruments are actively pulling adipose tissue and a tubular structure out of a surgical bag. The instruments are working in concert to extract the contents from the bag, which appears to be a continuous process. This action is a continuation of the removal of tissue from the surgical bag, which began in the previous frames. The tissue is gradually being drawn further out of the bag with each manipulation."
+    },
+    {
+      "batch": 3,
+      "file": "summary_3.md",
+      "start_frame": "frame_0004304.jpg",
+      "end_frame": "frame_0010726.jpg",
+      "frame_count": 15,
+      "continuity": "TRANSITIONS",
+      "summary": "Two grasping instruments are actively manipulating adipose tissue and a tubular structure, continuing to extract them from a surgical bag. The instruments are working to gradually pull these tissues further out of the bag. In the later frames, a gloved hand enters the field to assist in the removal process. This action represents a transition in the extraction of the specimen from the surgical bag, with direct manual assistance now being provided. The overall goal remains the complete removal of the resected tissues."
+    },
+    {
+      "batch": 4,
+      "file": "summary_4.md",
+      "start_frame": "frame_0010935.jpg",
+      "end_frame": "frame_0013703.jpg",
+      "frame_count": 15,
+      "continuity": "CONTINUES",
+      "summary": "The gloved hand and a grasping instrument are actively working together to extract adipose tissue and a tubular structure from a surgical bag. The tissues are being progressively pulled further out of the bag opening. This action continues the process of removing the resected specimen from the surgical field. The coordinated effort of the hand and instrument suggests a deliberate and careful extraction of the specimen."
+    },
+    {
+      "batch": 5,
+      "file": "summary_5.md",
+      "start_frame": "frame_0013749.jpg",
+      "end_frame": "frame_0015188.jpg",
+      "frame_count": 15,
+      "continuity": "TRANSITIONS",
+      "summary": "A gloved hand and forceps are actively manipulating adipose tissue and a tubular structure within the surgical field. These tissues are being pulled further out of a surgical bag, indicating continued extraction. A green liquid is then applied to the tissues, potentially for identification or sterilization purposes. This action represents a transition in the ongoing process of specimen removal and handling. The coordinated effort of the hand and instrument suggests a deliberate and careful manipulation of the specimen."
+    },
+    {
+      "batch": 6,
+      "file": "summary_6.md",
+      "start_frame": "frame_0015264.jpg",
+      "end_frame": "frame_0016434.jpg",
+      "frame_count": 15,
+      "continuity": "CONTINUES",
+      "summary": "A grasping instrument and a gloved hand are actively pulling adipose tissue and a tubular structure from within a surgical bag, indicating the continued extraction of a specimen. The green liquid previously applied is still visible on the specimen. The grasping instrument is repeatedly engaging with the tissue to facilitate its removal. This action continues the process of specimen extraction from the surgical field."
+    },
+    {
+      "batch": 7,
+      "file": "summary_7.md",
+      "start_frame": "frame_0016523.jpg",
+      "end_frame": "frame_0035671.jpg",
+      "frame_count": 15,
+      "continuity": "TRANSITIONS",
+      "summary": "A clip applier is being used to secure a tubular structure, indicating a new step in the surgical process. This action follows the previous manipulation of adipose tissue and the tubular structure, which are still being handled by a grasping instrument and a gloved hand. The surgical field is being cleared with a suction/irrigation tool, suggesting preparation for further dissection or removal. The green liquid previously observed on the specimen is still visible on the tubular structure, confirming its identity as part of the specimen. The overall progression shows the surgeon moving from general manipulation to a more specific action of securing anatomical structures."
+    },
+    {
+      "batch": 8,
+      "file": "summary_8.md",
+      "start_frame": "frame_0035706.jpg",
+      "end_frame": "frame_0037040.jpg",
+      "frame_count": 15,
+      "continuity": "TRANSITIONS",
+      "summary": "A grasping instrument is actively"
+    },
+    {
+      "batch": 9,
+      "file": "summary_9.md",
+      "start_frame": "frame_0037087.jpg",
+      "end_frame": "frame_0038343.jpg",
+      "frame_count": 15,
+      "continuity": "TRANSITIONS",
+      "summary": "A suction/irrigation tool is actively clearing dark fluid and then a lighter fluid from the surgical field. This action is improving the visibility of the underlying adipose tissue. The grasping instrument remains visible at the top of the frame, holding tissue. The continuous removal of fluids is essential for maintaining a clear operative view during the procedure."
+    },
+    {
+      "batch": 10,
+      "file": "summary_10.md",
+      "start_frame": "frame_0038443.jpg",
+      "end_frame": "frame_0039740.jpg",
+      "frame_count": 15,
+      "continuity": "TRANSITIONS",
+      "summary": "A dissecting instrument is actively separating adipose tissue from the peritoneal lining, revealing a tubular structure. This manipulation is performed with precision, carefully moving the adipose tissue aside. The grasping instrument, which was previously holding tissue, is now also involved in manipulating the adipose tissue. The overall goal appears to be the careful dissection and exposure of deeper anatomical structures, moving beyond the initial clearing of fluids."
+    },
+    {
+      "batch": 11,
+      "file": "summary_11.md",
+      "start_frame": "frame_0039748.jpg",
+      "end_frame": "frame_0040753.jpg",
+      "frame_count": 15,
+      "continuity": "TRANSITIONS",
+      "summary": "Adipose tissue is being meticulously cleared and dissected by a dissecting instrument and a grasping instrument, revealing underlying anatomical structures. A tubular structure, possibly a duct or vessel, has been exposed, and a surgical clip is applied to it using a clip applier. This action suggests the ligation or occlusion of this structure, which is a new step in the dissection process. The careful manipulation of tissue continues to progress the exposure of deeper anatomy."
+    },
+    {
+      "batch": 12,
+      "file": "summary_12.md",
+      "start_frame": "frame_0040872.jpg",
+      "end_frame": "frame_0042652.jpg",
+      "frame_count": 15,
+      "continuity": "CONTINUES",
+      "summary": "A grasping instrument is actively pulling on adipose tissue, further"
+    },
+    {
+      "batch": 13,
+      "file": "summary_13.md",
+      "start_frame": "frame_0042739.jpg",
+      "end_frame": "frame_0043740.jpg",
+      "frame_count": 15,
+      "continuity": "CONTINUES",
+      "summary": "A grasping instrument continues to pull and stretch the adipose tissue, which is now more clearly visible and appears to be part of a larger, rounded structure. The instrument is repositioned slightly to maintain tension on the tissue. This manipulation likely aims to further expose underlying structures or to facilitate dissection of the adipose tissue. The overall action of manipulating adipose tissue for exposure is still ongoing."
+    },
+    {
+      "batch": 14,
+      "file": "summary_14.md",
+      "start_frame": "frame_0043741.jpg",
+      "end_frame": "frame_0045090.jpg",
+      "frame_count": 15,
+      "continuity": "CONTINUES",
+      "summary": "A grasping instrument is actively pulling on adipose tissue, stretching it away from the peritoneal lining. This manipulation is causing the adipose tissue to separate, revealing more of the underlying structures. The fibrous band previously observed remains visible across the adipose tissue. This action continues the process of manipulating the adipose tissue, likely to enhance exposure of the surgical field."
+    },
+    {
+      "batch": 15,
+      "file": "summary_15.md",
+      "start_frame": "frame_0045104.jpg",
+      "end_frame": "frame_0046518.jpg",
+      "frame_count": 15,
+      "continuity": "TRANSITIONS",
+      "summary": "A stapling instrument is actively being used on the adipose tissue, with a grasping instrument assisting in the manipulation. The stapling instrument appears to be applying staples to the adipose tissue, which is being held and stretched by the grasping instrument. This action is causing the adipose tissue to be compressed and potentially divided. This represents a new step in the manipulation of the adipose tissue, moving beyond simple stretching to a more definitive action."
+    },
+    {
+      "batch": 16,
+      "file": "summary_16.md",
+      "start_frame": "frame_0046579.jpg",
+      "end_frame": "frame_0047675.jpg",
+      "frame_count": 15,
+      "continuity": "CONTINUES",
+      "summary": "A stapling instrument is actively compressing and potentially dividing adipose tissue, with a grasping instrument assisting in the manipulation. The stapling instrument is seen closing around the tissue, and then retracting, suggesting a stapling action has occurred. There is visible blood and some white fibrous tissue in the area, indicating previous surgical activity. This continues the process of manipulating and resecting adipose tissue that was observed in the previous frames."
+    },
+    {
+      "batch": 17,
+      "file": "summary_17.md",
+      "start_frame": "frame_0047680.jpg",
+      "end_frame": "frame_0050946.jpg",
+      "frame_count": 15,
+      "continuity": "TRANSITIONS",
+      "summary": "A grasping instrument and a stapling instrument are actively manipulating and potentially resecting adipose tissue, with some visible blood in the area. The stapling instrument is seen closing around the tissue, suggesting a stapling action has occurred. Following this, the camera is withdrawn through a trocar, showing the abdominal wall and surgical drapes. This marks a transition from the previous focus on tissue manipulation to a broader view, possibly indicating the end of a specific dissection step or a change in instrument. The previous activity involved the ongoing manipulation and resection of adipose tissue."
+    },
+    {
+      "batch": 18,
+      "file": "summary_18.md",
+      "start_frame": "frame_0051080.jpg",
+      "end_frame": "frame_0052279.jpg",
+      "frame_count": 15,
+      "continuity": "TRANSITIONS",
+      "summary": "A tubular instrument is now visible, positioned to clear the surgical field, suggesting a transition in the surgical approach. This instrument is likely being used for irrigation or suction to manage fluids and improve visibility around the adipose tissue. A grasping instrument is also present, indicating that tissue manipulation is still ongoing in the area. The camera has returned to a close-up view of the internal anatomy, focusing on the adipose tissue and surrounding structures. This follows a previous phase where adipose tissue was manipulated and potentially resected."
+    },
+    {
+      "batch": 19,
+      "file": "summary_19.md",
+      "start_frame": "frame_0052595.jpg",
+      "end_frame": "frame_0060176.jpg",
+      "frame_count": 15,
+      "continuity": "TRANSITIONS",
+      "summary": "A tubular instrument is actively clearing blood and fluids from the surgical site, enhancing visibility of the adipose tissue and a tubular structure. Following this clearing, a grasping instrument begins to manipulate the adipose tissue, suggesting a continuation of tissue management. This action transitions from the previous focus on clearing the field, indicating a renewed effort to work with the adipose tissue. The surgical field is being meticulously prepared for further steps, building upon the earlier manipulation and potential resection of adipose tissue."
+    },
+    {
+      "batch": 20,
+      "file": "summary_20.md",
+      "start_frame": "frame_0060224.jpg",
+      "end_frame": "frame_0061637.jpg",
+      "frame_count": 15,
+      "continuity": "TRANSITIONS",
+      "summary": "A grasping instrument is actively manipulating and retracting adipose tissue, while a dissecting instrument is used to separate and clear it. This action reveals a tubular structure, which is subsequently ligated with clips by a clip applier. The surgical field is being progressively cleared and dissected to expose and secure anatomical structures. These actions build upon previous tissue manipulation and clearing efforts."
+    },
+    {
+      "batch": 21,
+      "file": "summary_21.md",
+      "start_frame": "frame_0061787.jpg",
+      "end_frame": "frame_0062583.jpg",
+      "frame_count": 15,
+      "continuity": "CONTINUES",
+      "summary": "A grasping instrument is retracting adipose tissue while a dissecting instrument is used to clear and separate it, revealing more of a tubular structure. The dissecting instrument is actively working to clear the area around the tubular structure. This continues the process of tissue manipulation and clearing, with the instruments working in conjunction to expose anatomical structures. The surgical field is being meticulously prepared for further intervention."
+    },
+    {
+      "batch": 22,
+      "file": "summary_22.md",
+      "start_frame": "frame_0062809.jpg",
+      "end_frame": "frame_0064359.jpg",
+      "frame_count": 15,
+      "continuity": "CONTINUES",
+      "summary": "A grasping instrument is continuing to retract adipose tissue, while a dissecting instrument is actively clearing and separating it from underlying structures. This action is progressing to further expose a tubular structure that was previously being revealed. The continuous manipulation of the adipose tissue and the ongoing dissection are aimed at providing better visualization of the surgical field. This methodical clearing of tissue is crucial for identifying and isolating anatomical structures."
+    },
+    {
+      "batch": 23,
+      "file": "summary_23.md",
+      "start_frame": "frame_0064377.jpg",
+      "end_frame": "frame_0065586.jpg",
+      "frame_count": 15,
+      "continuity": "CONTINUES",
+      "summary": "A grasping instrument continues to retract adipose tissue while a dissecting instrument works to separate it from underlying structures. A suction/irrigation tool is actively used to clear blood and fluid, improving the visibility of the surgical field. This ongoing manipulation and clearing of adipose tissue is crucial for further exposure of anatomical structures. The continuous effort to manage fluids and tissue ensures a clearer view for the surgeon."
+    },
+    {
+      "batch": 24,
+      "file": "summary_24.md",
+      "start_frame": "frame_0065618.jpg",
+      "end_frame": "frame_0066818.jpg",
+      "frame_count": 15,
+      "continuity": "CONTINUES",
+      "summary": "A grasping instrument continues to retract adipose tissue while a dissecting instrument works to separate it from underlying structures. The dissecting instrument is actively used to clear the tissue, and a suction/irrigation tool is used to remove blood and other fluids from the surgical field. This ongoing manipulation and clearing of adipose tissue and fluids is crucial for improving visibility and exposing deeper anatomical structures. The continuous effort to manage fluids and tissue ensures a clearer view for the surgeon as the dissection progresses."
+    },
+    {
+      "batch": 25,
+      "file": "summary_25.md",
+      "start_frame": "frame_0066902.jpg",
+      "end_frame": "frame_0068194.jpg",
+      "frame_count": 15,
+      "continuity": "CONTINUES",
+      "summary": "The surgical field shows ongoing manipulation of adipose tissue, with a grasping instrument retracting it and a dissecting instrument working to separate it. Blood and other bodily fluids are being actively removed from the area by a suction/irrigation tool. This continuous clearing of tissue and fluids is progressively improving visibility within the surgical site. The surgeon is systematically working to expose underlying structures by removing obstructions."
+    },
+    {
+      "batch": 26,
+      "file": "summary_26.md",
+      "start_frame": "frame_0068246.jpg",
+      "end_frame": "frame_0069654.jpg",
+      "frame_count": 15,
+      "continuity": "CONTINUES",
+      "summary": "The grasping instrument is actively retracting and repositioning adipose tissue, while a dissecting instrument continues to separate it from underlying structures. Blood and other bodily fluids are being consistently removed by a suction/irrigation tool, which is crucial for maintaining clear visibility within the surgical site. This process of clearing and separating tissue is a continuation of the previous actions, progressively exposing deeper anatomical structures. The ongoing manipulation of tissue and fluid removal is systematically preparing the area for the next stage of the procedure."
+    },
+    {
+      "batch": 27,
+      "file": "summary_27.md",
+      "start_frame": "frame_0069767.jpg",
+      "end_frame": "frame_0071113.jpg",
+      "frame_count": 15,
+      "continuity": "CONTINUES",
+      "summary": "The dissecting instrument is actively separating adipose tissue, which appears to be a continuation of the dissection process. A grasping instrument is also visible, assisting in the manipulation of tissue within the surgical field. This ongoing separation of tissue is progressively revealing deeper structures. The presence of blood and fluids indicates active dissection, which is being managed to maintain visibility. The overall action suggests a methodical clearing of the surgical site to prepare for subsequent steps."
+    },
+    {
+      "batch": 28,
+      "file": "summary_28.md",
+      "start_frame": "frame_0071121.jpg",
+      "end_frame": "frame_0072165.jpg",
+      "frame_count": 15,
+      "continuity": "TRANSITIONS",
+      "summary": "A dissecting instrument is actively separating adipose tissue and peritoneum, revealing more of the underlying structures. A grasping instrument is also visible, assisting"
+    },
+    {
+      "batch": 29,
+      "file": "summary_29.md",
+      "start_frame": "frame_0072283.jpg",
+      "end_frame": "frame_0073421.jpg",
+      "frame_count": 15,
+      "continuity": "TRANSITIONS",
+      "summary": "A tubular instrument is being inserted into the abdominal cavity through a small opening in the peritoneum. This insertion appears to be creating a new access point for the surgical procedure. Following this, a dissecting instrument is seen manipulating adipose tissue, continuing the process of clearing the surgical field. The overall goal seems to be to gain better visualization and access to deeper structures."
+    },
+    {
+      "batch": 30,
+      "file": "summary_30.md",
+      "start_frame": "frame_0073446.jpg",
+      "end_frame": "frame_0074911.jpg",
+      "frame_count": 15,
+      "continuity": "CONTINUES",
+      "summary": "A dissecting instrument is actively separating and clearing adipose tissue, revealing more of the underlying structures. This action is continuing to clear the surgical field, which is still partially obscured by fatty tissue and some blood. The dissecting instrument is working in conjunction with a grasping instrument and a tubular structure, which may be for suction or irrigation. This ongoing manipulation aims to improve visualization and access to the surgical site, building upon previous efforts to prepare the area."
+    },
+    {
+      "batch": 31,
+      "file": "summary_31.md",
+      "start_frame": "frame_0074979.jpg",
+      "end_frame": "frame_0076458.jpg",
+      "frame_count": 15,
+      "continuity": "CONTINUES",
+      "summary": "A dissecting instrument is actively separating and clearing adipose tissue, revealing more of the underlying structures. This action is continuing to clear the surgical field, which is still partially obscured by fatty tissue and some blood. The dissecting instrument is working in conjunction with a grasping instrument and a tubular structure, which may be for suction or irrigation. This ongoing manipulation aims to improve visualization and access to the surgical site, building upon previous efforts to prepare the area."
+    },
+    {
+      "batch": 32,
+      "file": "summary_32.md",
+      "start_frame": "frame_0076492.jpg",
+      "end_frame": "frame_0077661.jpg",
+      "frame_count": 15,
+      "continuity": "CONTINUES",
+      "summary": "The dissecting instrument and grasping instrument are actively separating and clearing adipose tissue, which is a continuation of the previous actions. This ongoing manipulation is progressively revealing more of the underlying anatomical structures. The tubular structure remains visible in the surgical field, suggesting its continued use for irrigation or suction. The overall goal of these actions is to enhance the surgeon's view and prepare the area for subsequent surgical steps. The instruments are meticulously working to create a clearer surgical plane."
+    },
+    {
+      "batch": 33,
+      "file": "summary_33.md",
+      "start_frame": "frame_0077738.jpg",
+      "end_frame": "frame_0078883.jpg",
+      "frame_count": 15,
+      "continuity": "CONTINUES",
+      "summary": "The dissecting instrument and grasping instrument are actively separating and clearing adipose tissue, which is a continuation of the previous actions. This ongoing manipulation is progressively revealing more of the underlying anatomical structures, including the peritoneal lining. The tubular structure remains visible in the surgical field, suggesting its continued use for irrigation or suction as the area is being cleared. The instruments are meticulously working to create a clearer surgical plane, enhancing the surgeon's view."
+    },
+    {
+      "batch": 34,
+      "file": "summary_34.md",
+      "start_frame": "frame_0079034.jpg",
+      "end_frame": "frame_0080063.jpg",
+      "frame_count": 15,
+      "continuity": "TRANSITIONS",
+      "summary": "The camera is being repositioned, causing the view of the adipose tissue and peritoneal lining to shift significantly. Initially, a small amount of blood is visible on the peritoneal lining, which then becomes more exposed as the camera moves. The adipose tissue, which was previously being cleared, is now seen shifting and eventually fills the lower portion of the view. The surgical field is transitioning from a focused view of tissue manipulation to a broader or different perspective, as indicated by the final blurred frame. This suggests a change in the immediate area of interest for the surgeon."
+    },
+    {
+      "batch": 35,
+      "file": "summary_35.md",
+      "start_frame": "frame_0080131.jpg",
+      "end_frame": "frame_0082718.jpg",
+      "frame_count": 15,
+      "continuity": "TRANSITIONS",
+      "summary": "A grasping instrument is briefly visible in the initial frames, indicating some manipulation of the tissue. The camera then moves through what appears to be a trocar, transitioning the view. Following this, the camera explores different regions of the peritoneal lining and underlying adipose tissue, revealing a network of blood vessels and some areas of superficial bleeding. This suggests a continued exploration or repositioning within the abdominal cavity after the previous camera adjustment. The surgical field is being thoroughly examined, possibly to identify key anatomical landmarks or to assess the extent of the surgical area."
+    },
+    {
+      "batch": 36,
+      "file": "summary_36.md",
+      "start_frame": "frame_0083034.jpg",
+      "end_frame": "frame_0083324.jpg",
+      "frame_count": 7,
+      "continuity": "TRANSITIONS",
+      "summary": "The camera is being maneuvered to reveal the peritoneal lining and adipose tissue, and a tubular structure is being inserted or adjusted. This action appears to be a continuation of the exploration phase, but with a new instrument entering the field. The initial frames show a broad view of the abdominal cavity, with the camera then moving closer to the peritoneal surface. The tubular structure becomes more prominent as the camera adjusts, suggesting it is being positioned for further surgical steps. This indicates a transition from general exploration to more focused access within the abdominal cavity."
+    }
+  ]
+}

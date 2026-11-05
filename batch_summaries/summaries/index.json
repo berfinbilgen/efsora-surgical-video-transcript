@@ -1,0 +1,331 @@
+{
+  "model": "google/gemini-2.5-flash",
+  "total_batches": 36,
+  "completed": 36,
+  "summaries": [
+    {
+      "batch": 1,
+      "file": "summary_1.md",
+      "start_frame": "frame_0001309.jpg",
+      "end_frame": "frame_0003266.jpg",
+      "frame_count": 15,
+      "continuity": "N/A (first batch)",
+      "summary": "A surgical specimen is being extracted from the abdominal cavity. A grasping instrument is used to manipulate the specimen, pulling it through a circular port protector. The specimen appears to be a section of fatty tissue, possibly the gallbladder, and some blood is visible on the port protector and surrounding tissue."
+    },
+    {
+      "batch": 2,
+      "file": "summary_2.md",
+      "start_frame": "frame_0003354.jpg",
+      "end_frame": "frame_0004296.jpg",
+      "frame_count": 15,
+      "continuity": "N/A (first batch)",
+      "summary": "A surgical specimen, appearing to be fatty tissue, is being extracted from"
+    },
+    {
+      "batch": 3,
+      "file": "summary_3.md",
+      "start_frame": "frame_0004304.jpg",
+      "end_frame": "frame_0010726.jpg",
+      "frame_count": 15,
+      "continuity": "TRANSITIONS",
+      "summary": "A surgical specimen, appearing to be fatty tissue, was being extracted from the surgical site. In the current frames, a grasping instrument is manipulating the fatty tissue within a specimen retrieval bag, pulling it further into the bag. Another grasping instrument is also visible, assisting in the manipulation of the tissue. Towards the end of the sequence, a gloved finger appears, pushing the tissue into the retrieval bag, indicating the completion of the specimen extraction. The surgical field is now being prepared for the next phase of the procedure."
+    },
+    {
+      "batch": 4,
+      "file": "summary_4.md",
+      "start_frame": "frame_0010935.jpg",
+      "end_frame": "frame_0013703.jpg",
+      "frame_count": 15,
+      "continuity": "N/A (first batch)",
+      "summary": "A surgical specimen, appearing to be fatty tissue, is being extracted from the surgical site. A gloved finger is visible, pushing the tissue into a specimen retrieval bag. A grasping instrument is also visible, assisting in the manipulation of the tissue by pulling it further into the bag. The tissue is gradually being pushed deeper into the retrieval bag, indicating the continued process of specimen extraction. The surgical field is being prepared for the next phase of the procedure."
+    },
+    {
+      "batch": 5,
+      "file": "summary_5.md",
+      "start_frame": "frame_0013749.jpg",
+      "end_frame": "frame_0015188.jpg",
+      "frame_count": 15,
+      "continuity": "N/A (first batch)",
+      "summary": "The extraction of a surgical specimen, identified as fatty tissue, continues. A gloved finger is actively pushing the tissue further into a specimen retrieval bag, while a grasping instrument assists by pulling the tissue deeper into the bag. The tissue is progressively being maneuvered into the bag, indicating the ongoing process of removal. In the later frames, a green liquid is introduced and spreads over the tissue within the retrieval bag, suggesting a possible irrigation or marking step during the extraction process."
+    },
+    {
+      "batch": 6,
+      "file": "summary_6.md",
+      "start_frame": "frame_0015264.jpg",
+      "end_frame": "frame_0016434.jpg",
+      "frame_count": 15,
+      "continuity": "CONTINUES",
+      "summary": "The extraction of a surgical specimen, identified as fatty tissue, continues. A gloved finger is actively pushing the tissue further into a specimen retrieval bag, while a grasping instrument assists by pulling the tissue deeper into the bag. The tissue is progressively being maneuvered into the bag, indicating the ongoing process of removal. In these frames, the green liquid introduced earlier is still visible on the tissue, and a grasping instrument is seen manipulating the tissue further into the bag, working in conjunction with the gloved finger."
+    },
+    {
+      "batch": 7,
+      "file": "summary_7.md",
+      "start_frame": "frame_0016523.jpg",
+      "end_frame": "frame_0035671.jpg",
+      "frame_count": 15,
+      "continuity": "TRANSITIONS",
+      "summary": "The extraction of the fatty tissue specimen into the retrieval bag continues, with a gloved finger and a grasping instrument working together to push and pull the tissue deeper into the bag. The green liquid previously introduced is still visible on the tissue. Subsequently, the view shifts, and a different grasping instrument is seen manipulating more fatty tissue within the abdominal cavity. This suggests the completion of the initial specimen extraction and a transition to further exploration or manipulation of internal tissues."
+    },
+    {
+      "batch": 8,
+      "file": "summary_8.md",
+      "start_frame": "frame_0035706.jpg",
+      "end_frame": "frame_0037040.jpg",
+      "frame_count": 15,
+      "continuity": "TRANSITIONS",
+      "summary": "The previous action of manipulating fatty tissue within the abdominal cavity continues. A grasping instrument is used to clear a cavity containing a dark red liquid, possibly blood or bile, and small pieces of tissue. Another instrument, possibly a suction device or a different type of grasping instrument, is introduced to further clear the area. The instruments work to remove the liquid and debris, revealing more fatty tissue and what appears to be a surgical clip. This suggests a continued effort to clean and prepare the surgical field."
+    },
+    {
+      "batch": 9,
+      "file": "summary_9.md",
+      "start_frame": "frame_0037087.jpg",
+      "end_frame": "frame_0038343.jpg",
+      "frame_count": 15,
+      "continuity": "CONTINUES",
+      "summary": "The manipulation of fatty tissue within the abdominal cavity continues. A grasping instrument and a suction/irrigation tool are actively used to clear a cavity containing dark red liquid and small pieces of tissue. The suction/irrigation tool is used to remove the liquid and debris, revealing more fatty tissue and what appears to be surgical clips. The area is being cleaned and prepared, with the suction/irrigation tool repeatedly clearing fluid and debris to improve visibility."
+    },
+    {
+      "batch": 10,
+      "file": "summary_10.md",
+      "start_frame": "frame_0038443.jpg",
+      "end_frame": "frame_0039740.jpg",
+      "frame_count": 15,
+      "continuity": "TRANSITIONS",
+      "summary": "The manipulation of fatty tissue within the abdominal cavity continues, with a grasping instrument and a suction/irrigation tool clearing a cavity containing dark red liquid and small pieces of tissue. The suction/irrigation tool is used to remove the liquid and debris, revealing more fatty tissue and what appears to be surgical clips. A new instrument, possibly a dissector or a clip applier, is introduced and used to manipulate and separate fatty tissue, revealing a tubular structure. The instruments continue to work to clear and expose the area, with the tubular structure becoming more prominent."
+    },
+    {
+      "batch": 11,
+      "file": "summary_11.md",
+      "start_frame": "frame_0039748.jpg",
+      "end_frame": "frame_0040753.jpg",
+      "frame_count": 15,
+      "continuity": "TRANSITIONS",
+      "summary": "The manipulation of fatty tissue within the abdominal cavity continues, with a grasping instrument and a suction/irrigation tool clearing a cavity containing dark red liquid and small pieces of tissue. The suction/irrigation tool is used to remove the liquid and debris, revealing more fatty tissue and what appears to be surgical clips. A dissector or clip applier is used to manipulate and separate fatty tissue, revealing a tubular structure. In this sequence, a grasping instrument is used to further dissect and clear away fatty tissue, exposing more of the underlying structures, including a white, string-like structure that appears to be suture material or a tie."
+    },
+    {
+      "batch": 12,
+      "file": "summary_12.md",
+      "start_frame": "frame_0040872.jpg",
+      "end_frame": "frame_0042652.jpg",
+      "frame_count": 15,
+      "continuity": "N/A (first batch)",
+      "summary": "The manipulation of fatty tissue within the abdominal cavity continues, with a grasping instrument and a suction/irrigation tool clearing a cavity containing dark red liquid and small pieces of tissue. The suction/irrigation tool is used to remove the liquid and debris, revealing more fatty tissue and what appears to be surgical clips. A dissector or clip applier is used to manipulate and separate fatty tissue, revealing a tubular structure. In this sequence, a grasping instrument is used to further dissect and clear away fatty tissue, exposing more of the underlying structures, including a white, string-like structure that appears to be suture material or a tie, which is then pulled taut and manipulated to further separate the fatty tissue."
+    },
+    {
+      "batch": 13,
+      "file": "summary_13.md",
+      "start_frame": "frame_0042739.jpg",
+      "end_frame": "frame_0043740.jpg",
+      "frame_count": 15,
+      "continuity": "N/A (first batch)",
+      "summary": "A grasping instrument is used to continue dissecting and clearing away fatty tissue within the abdominal cavity. The instrument is seen manipulating a white, string-like structure, likely suture material or a tie, which is being pulled taut to further separate the fatty tissue. This action gradually reveals a more defined, rounded structure, which appears to be a mass of fatty tissue, now encircled by the white string-like material. The dissection continues to expose and isolate this fatty mass."
+    },
+    {
+      "batch": 14,
+      "file": "summary_14.md",
+      "start_frame": "frame_0043741.jpg",
+      "end_frame": "frame_0045090.jpg",
+      "frame_count": 15,
+      "continuity": "CONTINUES",
+      "summary": "A grasping instrument continues to dissect and clear away fatty tissue within the abdominal cavity. The instrument is seen manipulating a white, string-like structure, likely suture material or a tie, which is being pulled taut to further separate the fatty tissue. This action gradually reveals a more defined, rounded structure, which appears to be a mass of fatty tissue, now encircled by the white string-like material. The instrument is now seen gently pushing and pulling on the fatty tissue, further separating it from underlying structures."
+    },
+    {
+      "batch": 15,
+      "file": "summary_15.md",
+      "start_frame": "frame_0045104.jpg",
+      "end_frame": "frame_0046518.jpg",
+      "frame_count": 15,
+      "continuity": "TRANSITIONS",
+      "summary": "A grasping instrument continues to dissect and clear away fatty tissue within the abdominal cavity. The instrument is seen manipulating a white, string-like structure, likely suture material or a tie, which is being pulled taut to further separate the fatty tissue. The instrument then applies a clip to the fatty tissue, securing the white string-like structure. Following this, a second grasping instrument is introduced, and both instruments work to further manipulate and separate the fatty tissue, revealing more underlying structures."
+    },
+    {
+      "batch": 16,
+      "file": "summary_16.md",
+      "start_frame": "frame_0046579.jpg",
+      "end_frame": "frame_0047675.jpg",
+      "frame_count": 15,
+      "continuity": "N/A (first batch)",
+      "summary": "A grasping instrument continues to dissect and clear away fatty tissue within the abdominal cavity. The instrument is seen manipulating a white, string-like structure, likely suture material or a tie, which is being pulled taut to further separate the fatty tissue. The instrument then applies a clip to the fatty tissue, securing the white string-like structure. Following this, a second grasping instrument is introduced, and both instruments work to further manipulate and separate the fatty tissue, revealing more underlying structures. The instruments continue to manipulate the fatty tissue, with one instrument applying a clip to secure the tissue."
+    },
+    {
+      "batch": 17,
+      "file": "summary_17.md",
+      "start_frame": "frame_0047680.jpg",
+      "end_frame": "frame_0050946.jpg",
+      "frame_count": 15,
+      "continuity": "TRANSITIONS",
+      "summary": "A grasping instrument continues to dissect and clear away fatty tissue within the abdominal cavity. The instrument is seen manipulating a white, string-like structure, likely suture material or a tie, which is being pulled taut to further separate the fatty tissue. The instrument then applies a clip to the fatty tissue, securing the white string-like structure. Following this, a second grasping instrument is introduced, and both instruments work to further manipulate and separate the fatty tissue. The instruments continue to manipulate the fatty tissue, with one instrument applying a clip to secure the tissue. The view then shifts to show the exterior of the abdominal wall, with a trocar being inserted, indicating a change in instrument or port placement."
+    },
+    {
+      "batch": 18,
+      "file": "summary_18.md",
+      "start_frame": "frame_0051080.jpg",
+      "end_frame": "frame_0052279.jpg",
+      "frame_count": 15,
+      "continuity": "N/A (first batch)",
+      "summary": "A grasping instrument continues to dissect and clear away fatty tissue within the abdominal cavity. The instrument is seen manipulating a white, string-like structure, likely suture material or a tie, which is being pulled taut to further separate the fatty tissue. The instrument then applies a clip to the fatty tissue, securing the white string-like structure. Following this, a second grasping instrument is introduced, and both instruments work to further manipulate and separate the fatty tissue. The view then shifts to show the interior of the abdominal cavity, where a white, tubular structure is now visible, surrounded by fatty tissue, and a grasping instrument appears to be manipulating the surrounding tissue."
+    },
+    {
+      "batch": 19,
+      "file": "summary_19.md",
+      "start_frame": "frame_0052595.jpg",
+      "end_frame": "frame_0060176.jpg",
+      "frame_count": 15,
+      "continuity": "TRANSITIONS",
+      "summary": "A grasping instrument continues to dissect and clear away fatty tissue within the abdominal cavity, manipulating a white, string-like structure. A clip is applied to secure this structure within the fatty tissue. A second grasping instrument is introduced, and both instruments work to further manipulate and separate the fatty tissue, revealing a white, tubular structure. In the current frames, a grasping instrument is used to clear more fatty tissue from around the white tubular structure, and then a suction instrument is introduced to clear blood and fluid from the surgical field."
+    },
+    {
+      "batch": 20,
+      "file": "summary_20.md",
+      "start_frame": "frame_0060224.jpg",
+      "end_frame": "frame_0061637.jpg",
+      "frame_count": 15,
+      "continuity": "CONTINUES",
+      "summary": "A grasping instrument continues to dissect and clear away fatty tissue within the abdominal cavity, manipulating a white, string-like structure. A clip is applied to secure this structure within the fatty tissue. A second grasping instrument is introduced, and both instruments work to further manipulate and separate the fatty tissue, revealing a white, tubular structure. In the current frames, a grasping instrument continues to clear more fatty tissue from around the white tubular structure, and then a suction instrument is introduced to clear blood and fluid from the surgical field. The suction instrument is then removed, and a grasping instrument is used to further manipulate and clear fatty tissue, causing some bleeding."
+    },
+    {
+      "batch": 21,
+      "file": "summary_21.md",
+      "start_frame": "frame_0061787.jpg",
+      "end_frame": "frame_0062583.jpg",
+      "frame_count": 15,
+      "continuity": "CONTINUES",
+      "summary": "A grasping instrument continues to dissect and clear away fatty tissue within the abdominal cavity, manipulating a white, string-like structure. A clip is applied to secure this structure within the fatty tissue. A second grasping instrument is introduced, and both instruments work to further manipulate and separate the fatty tissue, revealing a white, tubular structure. In the current frames, a grasping instrument continues to clear more fatty tissue from around the white tubular structure, and then a suction instrument is introduced to clear blood and fluid from the surgical field. The suction instrument is then removed, and a grasping instrument is used to further manipulate and clear fatty tissue, causing some bleeding. This bleeding is then cleared by a suction instrument, which is then removed, and a grasping instrument continues to clear fatty tissue."
+    },
+    {
+      "batch": 22,
+      "file": "summary_22.md",
+      "start_frame": "frame_0062809.jpg",
+      "end_frame": "frame_0064359.jpg",
+      "frame_count": 15,
+      "continuity": "N/A (first batch)",
+      "summary": "A grasping instrument continues to dissect and clear away fatty tissue within the abdominal cavity, manipulating a white, string-like structure. A clip is applied to secure this structure within the fatty tissue. A second grasping instrument is introduced, and both instruments work to further manipulate and separate the fatty tissue, revealing a white, tubular structure. In the current frames, a grasping instrument continues to clear more fatty tissue from around the white tubular structure, and then a suction instrument is introduced to clear blood and fluid from the surgical field. The suction instrument is then removed, and a grasping instrument is used to further manipulate and clear fatty tissue, causing some bleeding. This bleeding is then cleared by a suction instrument, which is then removed, and a grasping instrument continues to clear fatty tissue."
+    },
+    {
+      "batch": 23,
+      "file": "summary_23.md",
+      "start_frame": "frame_0064377.jpg",
+      "end_frame": "frame_0065586.jpg",
+      "frame_count": 15,
+      "continuity": "CONTINUES",
+      "summary": "A grasping instrument continues to clear fatty tissue from around a white tubular structure. Bleeding occurs during this manipulation, which is then cleared by a suction instrument. After the suction instrument is removed, a grasping instrument continues to clear fatty tissue. A second grasping instrument is then introduced to assist in further clearing the fatty tissue."
+    },
+    {
+      "batch": 24,
+      "file": "summary_24.md",
+      "start_frame": "frame_0065618.jpg",
+      "end_frame": "frame_0066818.jpg",
+      "frame_count": 15,
+      "continuity": "CONTINUES",
+      "summary": "A grasping instrument continues to clear fatty tissue from around a white tubular structure. Bleeding occurs during this manipulation, which is then cleared by a suction instrument. After the suction instrument is removed, a grasping instrument continues to clear fatty tissue. A second grasping instrument is then introduced to assist in further clearing the fatty tissue and a suction instrument is used again to clear accumulated blood."
+    },
+    {
+      "batch": 25,
+      "file": "summary_25.md",
+      "start_frame": "frame_0066902.jpg",
+      "end_frame": "frame_0068194.jpg",
+      "frame_count": 15,
+      "continuity": "CONTINUES",
+      "summary": "A grasping instrument continues to clear fatty tissue from around a white tubular structure. Bleeding occurs during this manipulation, which is then cleared by a suction instrument. After the suction instrument is removed, a grasping instrument continues to clear fatty tissue. A second grasping instrument is then introduced to assist in further clearing the fatty tissue and a suction instrument is used again to clear accumulated blood. This process of clearing fatty tissue with a grasping instrument and then using a suction instrument to remove blood is repeated."
+    },
+    {
+      "batch": 26,
+      "file": "summary_26.md",
+      "start_frame": "frame_0068246.jpg",
+      "end_frame": "frame_0069654.jpg",
+      "frame_count": 15,
+      "continuity": "CONTINUES",
+      "summary": "A grasping instrument continues to clear fatty tissue from around a white tubular structure. Bleeding occurs during this manipulation, which is then cleared by a suction instrument. After the suction instrument is removed, a grasping instrument continues to clear fatty tissue. A second grasping instrument is then introduced to assist in further clearing the fatty tissue and a suction instrument is used again to clear accumulated blood. This process of clearing fatty tissue with a grasping instrument and then using a suction instrument to remove blood is repeated, with the grasping instrument continuing to manipulate and clear fatty tissue in this sequence."
+    },
+    {
+      "batch": 27,
+      "file": "summary_27.md",
+      "start_frame": "frame_0069767.jpg",
+      "end_frame": "frame_0071113.jpg",
+      "frame_count": 15,
+      "continuity": "TRANSITIONS",
+      "summary": "A grasping instrument continues to clear fatty tissue from around a white tubular structure. Bleeding occurs during this manipulation, which is then cleared by a suction instrument. After the suction instrument is removed, a grasping instrument continues to clear fatty tissue. A second grasping instrument is then introduced to assist in further clearing the fatty tissue and a suction instrument is used again to clear accumulated blood. In the current frames, the suction instrument is removed, and a grasping instrument continues to manipulate and clear fatty tissue, moving it away from the area of interest."
+    },
+    {
+      "batch": 28,
+      "file": "summary_28.md",
+      "start_frame": "frame_0071121.jpg",
+      "end_frame": "frame_0072165.jpg",
+      "frame_count": 15,
+      "continuity": "TRANSITIONS",
+      "summary": "A grasping instrument continues to clear fatty tissue from around a white tubular structure. Bleeding occurs during this manipulation, which is then cleared by a suction instrument. After the suction instrument is removed, a grasping instrument continues to clear fatty tissue. A second grasping instrument is then introduced to assist in further clearing the fatty tissue, and a suction instrument is used again to clear accumulated blood. The suction instrument is removed, and the two grasping instruments work together to manipulate and clear fatty tissue, moving it away from the area of interest to reveal more underlying structures."
+    },
+    {
+      "batch": 29,
+      "file": "summary_29.md",
+      "start_frame": "frame_0072283.jpg",
+      "end_frame": "frame_0073421.jpg",
+      "frame_count": 15,
+      "continuity": "NEW_PHASE",
+      "summary": "The two grasping instruments and suction instrument are removed from the surgical field. A new instrument, possibly a cautery device, is introduced and used to cauterize a small bleeding point or vessel on the abdominal wall. This instrument is then removed. Subsequently, a grasping instrument and a suction instrument are re-introduced into the surgical field, and the grasping instrument begins to manipulate fatty tissue."
+    },
+    {
+      "batch": 30,
+      "file": "summary_30.md",
+      "start_frame": "frame_0073446.jpg",
+      "end_frame": "frame_0074911.jpg",
+      "frame_count": 15,
+      "continuity": "N/A (first batch)",
+      "summary": "The two grasping instruments and suction instrument were removed from the surgical field. A new instrument, possibly a cautery device, was introduced and used to cauterize a small bleeding point or vessel on the abdominal wall, then removed. Subsequently, a grasping instrument and a suction instrument were re-introduced into the surgical field. The grasping instrument continues to manipulate fatty tissue, moving it to expose underlying structures."
+    },
+    {
+      "batch": 31,
+      "file": "summary_31.md",
+      "start_frame": "frame_0074979.jpg",
+      "end_frame": "frame_0076458.jpg",
+      "frame_count": 15,
+      "continuity": "CONTINUES",
+      "summary": "A grasping instrument continues to manipulate fatty tissue, moving it to expose underlying structures. A white, flexible, tubular structure, possibly a drain or a retraction device, is visible and is being repositioned by the grasping instrument. The instrument appears to be carefully working around this tubular structure and the surrounding tissue. The suction instrument is no longer visible in these frames."
+    },
+    {
+      "batch": 32,
+      "file": "summary_32.md",
+      "start_frame": "frame_0076492.jpg",
+      "end_frame": "frame_0077661.jpg",
+      "frame_count": 15,
+      "continuity": "TRANSITIONS",
+      "summary": "A grasping instrument continues to manipulate fatty tissue, moving it to expose underlying structures. A white, flexible, tubular structure, possibly a drain or a retraction device, is visible and is being repositioned by the grasping instrument. The instrument appears to be carefully working around this tubular structure and the surrounding tissue, and then moves to dissect or separate the fatty tissue. Another grasping instrument is introduced and begins to manipulate the fatty tissue as well, working in conjunction with the first instrument."
+    },
+    {
+      "batch": 33,
+      "file": "summary_33.md",
+      "start_frame": "frame_0077738.jpg",
+      "end_frame": "frame_0078883.jpg",
+      "frame_count": 15,
+      "continuity": "TRANSITIONS",
+      "summary": "A grasping instrument continues to manipulate fatty tissue, moving it to expose underlying structures. A white, flexible, tubular structure, possibly a drain or a retraction device, is visible and is being repositioned by the grasping instrument. The instrument appears to be carefully working around this tubular structure and the surrounding tissue, and then moves to dissect or separate the fatty tissue. Another grasping instrument is introduced and begins to manipulate the fatty tissue as well, working in conjunction with the first instrument. The instruments then retract, and the tubular structure is seen to be fully inserted and positioned, with a small amount of tissue visible around its entry point."
+    },
+    {
+      "batch": 34,
+      "file": "summary_34.md",
+      "start_frame": "frame_0079034.jpg",
+      "end_frame": "frame_0080063.jpg",
+      "frame_count": 15,
+      "continuity": "NEW_PHASE",
+      "summary": "The previous manipulation of fatty tissue and the repositioning of a tubular structure has concluded. The view then shifts dramatically, revealing a large expanse of yellow fatty tissue at the bottom of the frame, with what appears to be the abdominal wall or diaphragm visible above it. No instruments are visible in this sequence of frames, suggesting a period of observation or camera repositioning. The camera then moves closer to the fatty tissue, and the view becomes blurred as if the camera is being withdrawn or re-inserted."
+    },
+    {
+      "batch": 35,
+      "file": "summary_35.md",
+      "start_frame": "frame_0080131.jpg",
+      "end_frame": "frame_0082718.jpg",
+      "frame_count": 15,
+      "continuity": "TRANSITIONS",
+      "summary": "The previous manipulation of fatty tissue and the repositioning of a tubular structure concluded with a period of camera repositioning. The camera then moved closer to the fatty tissue, and the view became blurred as if the camera was being withdrawn or re-inserted. In the current frames, a grasping instrument briefly appears in the upper left, then the camera is withdrawn completely, showing the inside of the cannula. The camera is then reinserted, and the view is of various internal tissues, including what appears to be the abdominal wall and some vascular structures."
+    },
+    {
+      "batch": 36,
+      "file": "summary_36.md",
+      "start_frame": "frame_0083034.jpg",
+      "end_frame": "frame_0083324.jpg",
+      "frame_count": 7,
+      "continuity": "NEW_PHASE",
+      "summary": "The previous manipulation of fatty tissue and the repositioning of a tubular structure concluded with a period of camera repositioning. The camera then moved closer to the fatty tissue, and the view became blurred as if the camera was being withdrawn or re-inserted. In the current frames, a grasping instrument briefly appeared in the upper left, then the camera was withdrawn completely, showing the inside of the cannula. The camera is then reinserted, and the view is of various internal tissues, including what appears to be the abdominal wall and some vascular structures. The camera then moves to show a clear view of the abdominal wall, with an opening visible, likely a port site."
+    }
+  ]
+}
